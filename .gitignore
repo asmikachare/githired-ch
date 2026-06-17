@@ -1,0 +1,14 @@
+# Large media files
+*.MOV
+*.mov
+*.avi
+*.mkv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
